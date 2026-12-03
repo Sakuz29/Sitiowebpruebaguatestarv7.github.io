@@ -2214,18 +2214,15 @@ html{scroll-snap-type:none}
 .gsx-root .gsx-header-cta .gsx-btn-donate{padding: .55rem .95rem; font-size: .82rem;}
 .gsx-root .gsx-menu-toggle{padding: .5rem .7rem; font-size: .8rem; gap: .3rem;}}
 @media (max-width: 760px){.gsx-root img, .gsx-root picture, .gsx-root video, .gsx-root iframe{max-width: 100%;}}
-.gsx-root{scroll-padding-top: 120px;}
-.gsx-root .gsx-utility{position: sticky; top: 0; z-index: 101;}
-.gsx-root .gsx-utility .gsx-wrap{min-height: 36px; height: 36px;}
-.gsx-root .gsx-site-header{top: 36px;}
 .gsx-root { --nav: #c1592f; --nav-dark: #9c4423; --nav-ink: #7a3418; --mega-bg: #fbeee3; --sky: #e08a4a; --sky-deep: #c1592f; --sky-wash: #f6e5d4; font-family: var(--body-font); color: var(--ink); line-height: 1.6; font-size: 16px; }
 .gsx-root, .gsx-root * { box-sizing: border-box; }
 .gsx-root img { max-width: 100%; height: auto; display: block; }
 .gsx-root a { text-decoration: none; }
 .gsx-root .gsx-site-header { position: relative; z-index: 70; }
-.gsx-sticky { position: sticky; top: 0; z-index: 70; }
+.gsx-sticky { position: sticky; top: -36px; z-index: 70; }
 html, body { overflow-x: clip !important; }
 .gsx-sticky .gsx-utility, .gsx-sticky .gsx-site-header { position: relative !important; top: 0 !important; }
+.gsx-sticky .gsx-utility .gsx-wrap { min-height: 36px; height: 36px; }
 .gsx-root .gsx-lang-bar { background: #fbeee3; color: #7a3418; border-bottom: 1px solid #f0d3bd; font-size: .95rem; }
 .gsx-root .gsx-lang-bar .gsx-wrap { display: flex; align-items: center; gap: .6rem; padding: .6rem 0; }
 .gsx-root .gsx-lang-bar svg { flex: none; }
