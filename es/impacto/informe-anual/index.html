@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap">
-<link rel="stylesheet" href="../../../assets/css/site.css?v=8.1">
+<link rel="stylesheet" href="../../../assets/css/site.css?v=8.2">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Informe anual 2026: Ellos decidieron primero", "url": "https://www.guatestar.org/es/impacto/informe-anual/", "inLanguage": "es", "isPartOf": {"@type": "WebSite", "name": "GuateStar", "url": "https://www.guatestar.org/"}, "publisher": {"@id": "https://www.guatestar.org/#org"}}</script>
 </head>
 <body>
@@ -697,7 +697,7 @@
   var $$ = function (s, el) { return Array.prototype.slice.call((el || R).querySelectorAll(s)); };
   var clamp = function (v) { return v < 0 ? 0 : v > 1 ? 1 : v; };
   var hh = 64;
-  function setHH() { var h = document.querySelector('.site-header'); hh = h ? h.offsetHeight : 64; R.style.setProperty('--hh', hh + 'px'); }
+  function setHH() { var h = document.querySelector('.site-header'), u = document.querySelector('.utility'); hh = (h ? h.offsetHeight : 64) + (u ? u.offsetHeight : 0); R.style.setProperty('--hh', hh + 'px'); }
   setHH();
 
   /* contadores */
@@ -899,7 +899,7 @@
   <p>¿Nos permites medir visitas de forma anónima para mejorar el sitio? No usamos cookies publicitarias. <a href="../../../es/privacidad/index.html">Más información</a></p>
   <div class="btn-row"><button class="btn btn-primary btn-sm" data-consent="yes">Aceptar</button><button class="btn btn-ghost btn-sm" data-consent="no">No, gracias</button></div>
 </div>
-<script src="../../../assets/js/config.js?v=8.1" defer></script>
-<script src="../../../assets/js/site.js?v=8.1" defer></script>
+<script src="../../../assets/js/config.js?v=8.2" defer></script>
+<script src="../../../assets/js/site.js?v=8.2" defer></script>
 </body>
 </html>
