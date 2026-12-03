@@ -1340,3 +1340,4 @@ main h2 { font-size: clamp(1.55rem, 3vw, 2.35rem); line-height: 1.12; }
 .rb-chips li { border: 1px solid rgba(255,255,255,.3); border-radius: 999px; padding: .4rem .9rem; font-size: .9rem; font-weight: 600; }
 .rb-chips li::before { content: "★ "; color: var(--sun); }
 @media (max-width: 860px) { .rb-grid { grid-template-columns: 1fr; } .rb-cover { max-width: 340px; } }
+@media (max-width: 760px) { .crea { display: flex; flex-wrap: wrap; justify-content: center; } .crea li { flex: 0 0 calc(33.333% - .6rem); } }
