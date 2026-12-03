@@ -1290,3 +1290,8 @@ main h2 { font-size: clamp(1.55rem, 3vw, 2.35rem); line-height: 1.12; }
 .prog-grid { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 .pc-body .bt-chip { align-self: flex-start; }
 @media (max-width: 600px) { .crea { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; } .crea li { padding: .9rem .3rem; font-size: .9rem; } }
+
+.chispa-badge { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+.chispa-badge picture, .chispa-badge img { width: 130px; height: 130px; object-fit: cover; border-radius: 26px; display: block; box-shadow: 0 10px 24px rgba(4,66,90,.15); }
+.chispa-badge span { font-size: 1.2rem; color: var(--nav-ink); }
+.chispa-badge b { font-size: 1.6rem; display: block; }
