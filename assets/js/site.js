@@ -260,7 +260,7 @@
   /* ---- Formularios (Web3Forms) ---- */
   var MSG = {
     es: { sending: 'Enviando…', err: 'No pudimos enviarlo. Revisa tu conexión e inténtalo otra vez.' },
-    en: { sending: 'Sending…', err: "We couldn't send it. Check your connection and try again." }
+    en: { sending: 'Sending…', err: "We couldn’t send it. Check your connection and try again." }
   }[LANG];
   document.querySelectorAll('form[data-w3f]').forEach(function (form) {
     form.addEventListener('submit', function (e) {
@@ -288,3 +288,8 @@
     });
   });
 })();
+
+/* recordar el idioma que elige la persona */
+document.querySelectorAll('.lang-switch a[hreflang]').forEach(function (a) {
+  a.addEventListener('click', function () { try { localStorage.setItem('gs-lang', a.getAttribute('hreflang')); } catch (e) {} });
+});
